@@ -1,0 +1,59 @@
+
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "iPhone 17 pro max",
+      "price": 799,
+      "category": "Electronics",
+      "description": "Apple iPhone 15 with 128GB storage and advanced camera.",
+      "image": "https://placehold.co/300x300?text=iPhone+15",
+      "rating": 4.8
+    },
+    {
+      "id": "2",
+      "name": "Samsung Galaxy S24",
+      "price": 899,
+      "category": "Electronics",
+      "description": "Samsung Galaxy S24 with powerful performance and AMOLED display.",
+      "image": "https://placehold.co/300x300?text=Samsung+S24",
+      "rating": 4.7
+    },
+    {
+      "id": "3",
+      "name": "MacBook Air M2",
+      "price": 999,
+      "category": "Laptop",
+      "description": "Apple MacBook Air M2 with 8GB RAM and 256GB SSD.",
+      "image": "https://placehold.co/300x300?text=MacBook+Air",
+      "rating": 4.9
+    },
+    {
+      "id": "4",
+      "name": "Sony WH-1000XM5",
+      "price": 349,
+      "category": "Headphones",
+      "description": "Wireless noise cancelling headphones with premium sound.",
+      "image": "https://placehold.co/300x300?text=Sony+Headphones",
+      "rating": 4.6
+    },
+    {
+      "id": "5",
+      "name": "Apple Watch Series 9",
+      "price": 399,
+      "category": "Smartwatch",
+      "description": "Smartwatch with fitness tracking and heart rate monitoring.",
+      "image": "https://placehold.co/300x300?text=Apple+Watch",
+      "rating": 4.5
+    },
+    {
+      "id": "6",
+      "name": "Logitech MX Master 4",
+      "price": 99,
+      "category": "Accessories",
+      "description": "Wireless ergonomic mouse for productivity and office work.",
+      "image": "https://placehold.co/300x300?text=Logitech+Mouse",
+      "rating": 4.7
+    }
+  ]
+}
